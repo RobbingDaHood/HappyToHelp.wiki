@@ -22,6 +22,7 @@ HappyHelp
 
 Technologies: 
 Mongo Atlas 
+This looks good: https://zanon.io/posts/building-serverless-websites-on-aws-tutorial 
 
 Probably need to make an app: 
 Can push events
