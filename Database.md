@@ -15,3 +15,7 @@ http://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.CoreC
 https://stackoverflow.com/questions/25606135/how-to-add-a-column-in-dynamodb 
 
 It is the lambda code that will create attributes. When the attributes are created, then we can make secondary indexes on them. Every index can index one or two attributes. Every secondary index will cost money. We can still query non indexed, but it will be very slow (and such expencive in lambda computing time, likely?). 
+
+Will create table for every kind of Event: 
+One time event with deadline (1. version) 
+Reacurring events (1. version will just make many of the first time, later it will gets its own table) 
