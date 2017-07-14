@@ -19,3 +19,7 @@ It is the lambda code that will create attributes. When the attributes are creat
 Will create table for every kind of Event: 
 One time event with deadline (1. version) 
 Reacurring events (1. version will just make many of the first time, later it will gets its own table) 
+
+
+Geospacing: 
+https://aws.amazon.com/blogs/mobile/geo-library-for-amazon-dynamodb-part-1-table-structure/ 
