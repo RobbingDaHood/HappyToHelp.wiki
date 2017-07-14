@@ -23,3 +23,7 @@ Reacurring events (1. version will just make many of the first time, later it wi
 
 Geospacing: 
 https://aws.amazon.com/blogs/mobile/geo-library-for-amazon-dynamodb-part-1-table-structure/ 
+https://www.npmjs.com/package/dynamodb-geo 
+
+But what about road network? 
+Can Ig et every event within 30 minutes cykling? 
