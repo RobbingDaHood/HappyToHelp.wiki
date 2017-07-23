@@ -1,3 +1,5 @@
+https://www.npmjs.com/package/dynamodb
+
 Event database: 
 
 Important indexes: 
