@@ -1,4 +1,4 @@
-https://www.npmjs.com/package/dynamodb
+https://aws.amazon.com/sdk-for-node-js/
 
 Event database: 
 
