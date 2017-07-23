@@ -1,4 +1,5 @@
 http://docs.aws.amazon.com/amazondynamodb/latest/gettingstartedguide/GettingStarted.NodeJs.03.html 
+http://docs.aws.amazon.com/amazondynamodb/latest/APIReference/API_Query.html
 
 Event database: 
 
