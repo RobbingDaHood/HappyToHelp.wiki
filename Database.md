@@ -1,4 +1,4 @@
-https://aws.amazon.com/sdk-for-node-js/
+http://docs.aws.amazon.com/amazondynamodb/latest/gettingstartedguide/GettingStarted.NodeJs.03.html 
 
 Event database: 
 
