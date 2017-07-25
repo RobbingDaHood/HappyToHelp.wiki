@@ -1,5 +1,13 @@
+Look at this example: https://aws.amazon.com/blogs/database/how-to-build-a-chat-application-with-amazon-elasticache-for-redis/ 
+
+
+
+
 https://aws.amazon.com/sqs/ 
 https://aws.amazon.com/sns/ 
+
+http://docs.aws.amazon.com/AWSJavaScriptSDK/latest/AWS/SQS.html
+
 
 For all new messages, then when the user can save them.... in a bucket? Probably cheapest. 
 
