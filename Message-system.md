@@ -1,4 +1,4 @@
-Look at this example: https://aws.amazon.com/blogs/database/how-to-build-a-chat-application-with-amazon-elasticache-for-redis/ 
+Look at this example: https://aws.amazon.com/blogs/database/how-to-build-a-chat-application-with-amazon-elasticache-for-redis/ (Not perfect for us)
 
 
 
