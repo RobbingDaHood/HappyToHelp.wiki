@@ -1,3 +1,10 @@
+https://www.google.dk/search?q=dynamodb+example+UpdateExpression+add+string+set&ie=utf-8&oe=utf-8&gws_rd=cr&ei=v9yRWbX_LKOC6QSU35rgBQ
+
+https://stackoverflow.com/questions/33278475/dynamodb-set-list-append-not-working-using-aws-sdk
+
+https://stackoverflow.com/questions/31288085/how-to-append-a-value-to-list-attribute-on-aws-dynamodb/35051660#35051660
+
+
 http://docs.aws.amazon.com/amazondynamodb/latest/gettingstartedguide/GettingStarted.NodeJs.03.html 
 http://docs.aws.amazon.com/amazondynamodb/latest/APIReference/API_Query.html
 
