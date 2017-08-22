@@ -1,3 +1,8 @@
+The add example WORKS!
+
+Next step is to give it a better name, clear all old objects and refactor all the creation, update etc. methods! 
+
+**********************
 https://www.google.dk/search?q=dynamodb+example+UpdateExpression+add+string+set&ie=utf-8&oe=utf-8&gws_rd=cr&ei=v9yRWbX_LKOC6QSU35rgBQ
 
 https://stackoverflow.com/questions/33278475/dynamodb-set-list-append-not-working-using-aws-sdk
