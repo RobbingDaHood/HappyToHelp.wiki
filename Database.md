@@ -2,6 +2,8 @@ The add example WORKS!
 
 Next step is to give it a better name, clear all old objects and refactor all the creation, update etc. methods! 
 
+But first make some test scripts: SO I do not need to write test command explicit every time! 
+
 **********************
 https://www.google.dk/search?q=dynamodb+example+UpdateExpression+add+string+set&ie=utf-8&oe=utf-8&gws_rd=cr&ei=v9yRWbX_LKOC6QSU35rgBQ
 
