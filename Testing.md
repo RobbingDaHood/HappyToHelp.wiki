@@ -5,5 +5,6 @@ https://medium.com/vandium-software/unit-testing-aws-lambda-functions-in-node-js
 https://serverless.com/blog/tdd-serverless/
 
 https://github.com/SC5/serverless-mocha-plugin 
+https://github.com/SC5/lambda-wrapper
 
 Also look into moving the default potition of sls test
