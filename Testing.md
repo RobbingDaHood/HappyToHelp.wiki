@@ -7,4 +7,6 @@ https://serverless.com/blog/tdd-serverless/
 https://github.com/SC5/serverless-mocha-plugin 
 https://github.com/SC5/lambda-wrapper
 
+Need to be able to parse paremters to the function call. 
+
 Also look into moving the default potition of sls test
