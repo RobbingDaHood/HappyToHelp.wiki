@@ -10,3 +10,5 @@ https://github.com/SC5/lambda-wrapper
 Need to be able to parse paremters to the function call: https://github.com/SC5/serverless-blog-workshop/blob/master/test/posts.js
 
 Also look into moving the default potition of sls test
+
+Maybe read later: https://claudiajs.com/tutorials/designing-testable-lambdas.html
