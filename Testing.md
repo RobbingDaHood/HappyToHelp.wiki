@@ -10,6 +10,9 @@ https://github.com/SC5/lambda-wrapper
 Need to be able to parse paremters to the function call: https://github.com/SC5/serverless-blog-workshop/blob/master/test/posts.js 
 
 
+https://www.google.dk/search?dcr=0&ei=eWn_WfjxNoP1kwXLz6foAw&q=test+aws+lambda+locally&oq=test+aws+&gs_l=psy-ab.3.0.0i203k1l10.239403.240745.0.242854.9.9.0.0.0.0.109.862.6j3.9.0....0...1.1.64.psy-ab..0.9.861...0j0i131k1j0i67k1j35i39k1.0.vYhKyXrDrDM 
+
+
 
 Also, get Atom errors fixed! 
 
