@@ -9,6 +9,10 @@ https://github.com/SC5/lambda-wrapper
 
 Need to be able to parse paremters to the function call: https://github.com/SC5/serverless-blog-workshop/blob/master/test/posts.js
 
+Need to read this: https://aws.amazon.com/about-aws/whats-new/2017/08/introducing-aws-sam-local-a-cli-tool-to-test-aws-lambda-functions-locally/ 
+
+Also, get Atom errors fixed! 
+
 Also look into moving the default potition of sls test
 
 Maybe read later: https://claudiajs.com/tutorials/designing-testable-lambdas.html
