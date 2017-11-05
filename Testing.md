@@ -4,6 +4,6 @@ https://medium.com/vandium-software/unit-testing-aws-lambda-functions-in-node-js
 
 https://serverless.com/blog/tdd-serverless/
 
-Upgrade nodeJS: http://docs.aws.amazon.com/lambda/latest/dg/nodejs-create-deployment-pkg.html 
+https://github.com/SC5/serverless-mocha-plugin 
 
 Also look into moving the default potition of sls test
