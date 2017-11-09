@@ -12,7 +12,7 @@ Need to be able to parse paremters to the function call: https://github.com/SC5/
 
 https://www.google.dk/search?dcr=0&ei=eWn_WfjxNoP1kwXLz6foAw&q=test+aws+lambda+locally&oq=test+aws+&gs_l=psy-ab.3.0.0i203k1l10.239403.240745.0.242854.9.9.0.0.0.0.109.862.6j3.9.0....0...1.1.64.psy-ab..0.9.861...0j0i131k1j0i67k1j35i39k1.0.vYhKyXrDrDM 
 
-
+https://hackernoon.com/running-and-debugging-aws-lambda-functions-locally-with-the-serverless-framework-and-vs-code-a254e2011010 (Maybe just use invoke?!)
 
 This could be a good guide for later: https://medium.com/a-man-with-no-server/unit-testing-a-serverless-application-b0e877142be5 (Some good structure and pure local) 
 
