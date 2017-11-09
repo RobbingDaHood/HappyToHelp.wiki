@@ -21,3 +21,5 @@ Also look into moving the default potition of sls test
 Maybe read later: https://claudiajs.com/tutorials/designing-testable-lambdas.html
 
 Need to read this: https://aws.amazon.com/about-aws/whats-new/2017/08/introducing-aws-sam-local-a-cli-tool-to-test-aws-lambda-functions-locally/ (completely idfferent way of doing it, would maybe work if I started over) :( 
+
+This is overkill: https://medium.freecodecamp.org/how-you-can-speed-up-serverless-development-by-simulating-aws-lambda-locally-41c61a60fbae 
