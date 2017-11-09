@@ -14,7 +14,7 @@ https://www.google.dk/search?dcr=0&ei=eWn_WfjxNoP1kwXLz6foAw&q=test+aws+lambda+l
 
 
 
-Also, get Atom errors fixed! 
+This could be a good guide for later: https://medium.com/a-man-with-no-server/unit-testing-a-serverless-application-b0e877142be5 (Some good structure and pure local) 
 
 Also look into moving the default potition of sls test
 
