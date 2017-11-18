@@ -4,6 +4,7 @@ npm test
 
 npm test -- -g "List OneTimeEvent"
 
+Can I start tests inside Atom? 
 ******************************************
 
 https://serverless.com/framework/docs/providers/aws/guide/testing/
