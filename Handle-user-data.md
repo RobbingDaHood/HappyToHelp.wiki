@@ -1,4 +1,6 @@
-Table with all user data, everybody can access them (When have sub ID) But only the user himself can edit it. 
+Table with all user data, everybody can access them (When have sub ID) But only the user himself can edit it. (Okay idea) 
+
+But maybe before my Front end developer gets started, then there is another solution to share user data. 
 
 ***********************************
 
